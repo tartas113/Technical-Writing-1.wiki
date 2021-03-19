@@ -1,8 +1,8 @@
 # Table of Content
 1. [Addition](#Addition-Function)
 2. [Subtraction](#Subtraction-Function)
-3. [Multiplication](#3Multiplication-Function)
-4. [Division](4Division-Function)
+3. [Multiplication](#Multiplication-Function)
+4. [Division](#Division-Function)
 
 
 
