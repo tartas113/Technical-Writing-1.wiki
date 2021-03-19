@@ -1,12 +1,12 @@
 # Table of Content
-1. [Addition](#1.-Addition-Function)
+1. [Addition](#Addition-Function)
 2. [Subtraction](#2.-Subtraction-Function)
 3. [Multiplication](#3.-Multiplication-Function)
 4. [Division](4.-Division-Function)
 
 
 
-## 1. Addition Function
+## Addition Function
 
 _**_**Please follow the steps below to perform the Addition**_**_
 * Open the App
