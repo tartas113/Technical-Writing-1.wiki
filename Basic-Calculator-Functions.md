@@ -1,4 +1,7 @@
-# Table of Content
+# Summary
+In this section you will find some of the basic calculation functions. 
+
+## Table of Content
 1. [Addition](#Addition-Function)
 2. [Subtraction](#Subtraction-Function)
 3. [Multiplication](#Multiplication-Function)
