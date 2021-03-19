@@ -9,7 +9,8 @@ In this section you will find some of the basic calculation functions.
 
 
 
-## 1. Addition Function
+### 1. Addition Function
+
 _**_**Please follow the steps below to perform the Addition**_**_
 * Open the App
 * Press the number (0, 1, 2, 3, -----9)
