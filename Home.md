@@ -1,1 +1,1 @@
-Welcome to the Basic-Calculation-Function wiki!
+Welcome to the Basic-Technical Writing wiki!
