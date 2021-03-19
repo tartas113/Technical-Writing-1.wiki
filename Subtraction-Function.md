@@ -9,4 +9,4 @@ _**_**Please follow the steps below to perform the Subtraction**_**_
 ### **The result will be displayed on the Screen**
 
 ### For Example: 5 - 2 = 3
-https://github.com/tartas113/Github-Wiki-Pages-Updation/blob/main/Subtraction%20Function.PNG
+![](https://github.com/tartas113/Github-Wiki-Pages-Updation/blob/main/Subtraction%20Function.PNG)
