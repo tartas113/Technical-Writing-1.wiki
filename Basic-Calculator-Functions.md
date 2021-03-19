@@ -1,5 +1,5 @@
 # Summary
-In this section you will find some of the basic calculator functions. 
+In this section you will find some of the **Basic Calculator Functions**. 
 
 ## Table of Content
 1. [Addition](#Addition-Function)
