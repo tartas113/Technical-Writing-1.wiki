@@ -10,4 +10,4 @@ _**_**Please follow the steps below to perform the Division**_**_
 
 ### For Example: 6 / 2 = 3
 
-https://github.com/tartas113/Github-Wiki-Pages-Updation/blob/main/Division%20Function.PNG
+![](https://github.com/tartas113/Github-Wiki-Pages-Updation/blob/main/Division%20Function.PNG)
