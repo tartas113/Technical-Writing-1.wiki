@@ -1,8 +1,8 @@
 # Table of Content
 1. [Addition](#Addition-Function)
-2. [Subtraction](#2.-Subtraction-Function)
-3. [Multiplication](#3.-Multiplication-Function)
-4. [Division](4.-Division-Function)
+2. [Subtraction](#Subtraction-Function)
+3. [Multiplication](#3Multiplication-Function)
+4. [Division](4Division-Function)
 
 
 
@@ -21,7 +21,7 @@ _**_**Please follow the steps below to perform the Addition**_**_
 ![Addition Function](https://github.com/tartas113/Github-Wiki-Pages-Updation/blob/main/Addition%20Function.PNG)
 
 
-## 2. Subtraction Function
+## Subtraction Function
 _**_**Please follow the steps below to perform the Subtraction**_**_
 * Open the App
 * Press the number (0, 1, 2, 3, -----9)
@@ -35,7 +35,7 @@ _**_**Please follow the steps below to perform the Subtraction**_**_
 ![](https://github.com/tartas113/Github-Wiki-Pages-Updation/blob/main/Subtraction%20Function.PNG)
 
 
-## 3. Multiplication Function
+## Multiplication Function
 _**_**Please follow the steps below to perform the Multiplication**_**_
 * Open the App
 * Press the number (0, 1, 2, 3, -----9)
@@ -49,7 +49,7 @@ _**_**Please follow the steps below to perform the Multiplication**_**_
 ![](https://github.com/tartas113/Github-Wiki-Pages-Updation/blob/main/Multiplication.PNG)
 
 
-## 4. Division Function
+## Division Function
 _**_**Please follow the steps below to perform the Division**_**_
 * Open the App
 * Press the number (0, 1, 2, 3, -----9)
