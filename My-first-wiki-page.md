@@ -9,3 +9,4 @@ _**Please follow the steps below**_
 The result will be displayed on the Screen
 
 ### For Example: 2 + 3 = 5
+![Calculator image](https://github.com/tartas113/Github-Wiki-Pages-Updation/blob/main/Capture.PNG)
