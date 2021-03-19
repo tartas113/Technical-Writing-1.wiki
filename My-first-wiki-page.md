@@ -9,5 +9,3 @@ _**Please follow the steps below**_
 The result will be displayed on the Screen
 
 ### For Example: 2 + 3 = 5
-[Capture](C:\Users\LCLADMIN\Desktop\Images for wiki)
-
