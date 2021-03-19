@@ -30,4 +30,3 @@ git commit
 ### 7. To send an mail 
 [tahir.rhm@gmail.com](mailto:tahir.rhm@gmail.com)
 
-[Division reference](https://github.com/tartas113/Technical-Writing-1/wiki/Basic-Calculator-Functions#Division-Function)
