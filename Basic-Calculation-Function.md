@@ -1,4 +1,4 @@
-# 1. Addition Function
+## 1. Addition Function
 _**_**Please follow the steps below to perform the Addition**_**_
 * Open the App
 * Press the number (0, 1, 2, 3, -----9)
@@ -6,13 +6,13 @@ _**_**Please follow the steps below to perform the Addition**_**_
 * Press the other number (0, 1, 2, 3, -----9)
 * Press the **Equals Button** (**=**).
 
-### **The result will be displayed on the Screen**
+#### **The result will be displayed on the Screen**
 
-### For Example: 2 + 3 = 5
+### **For Example**: 2 + 3 = 5
 ![Addition Function](https://github.com/tartas113/Github-Wiki-Pages-Updation/blob/main/Addition%20Function.PNG)
 
 
-# 2. Subtraction Function
+## 2. Subtraction Function
 _**_**Please follow the steps below to perform the Subtraction**_**_
 * Open the App
 * Press the number (0, 1, 2, 3, -----9)
@@ -20,13 +20,13 @@ _**_**Please follow the steps below to perform the Subtraction**_**_
 * Press the other number (0, 1, 2, 3, -----9)
 * Press the **Equals Button** (**=**).
 
-### **The result will be displayed on the Screen**
+#### **The result will be displayed on the Screen**
 
-### For Example: 5 - 2 = 3
+### **For Example**: 5 - 2 = 3
 ![](https://github.com/tartas113/Github-Wiki-Pages-Updation/blob/main/Subtraction%20Function.PNG)
 
 
-# 3. Multiplication Function
+## 3. Multiplication Function
 _**_**Please follow the steps below to perform the Multiplication**_**_
 * Open the App
 * Press the number (0, 1, 2, 3, -----9)
@@ -34,13 +34,13 @@ _**_**Please follow the steps below to perform the Multiplication**_**_
 * Press the other number (0, 1, 2, 3, -----9)
 * Press the **Equals Button** (**=**).
 
-### **The result will be displayed on the Screen**
+#### **The result will be displayed on the Screen**
 
-### For Example: 2 * 3 = 6
+### **For Example**: 2 * 3 = 6
 ![](https://github.com/tartas113/Github-Wiki-Pages-Updation/blob/main/Multiplication.PNG)
 
 
-# 4. Division Function
+## 4. Division Function
 _**_**Please follow the steps below to perform the Division**_**_
 * Open the App
 * Press the number (0, 1, 2, 3, -----9)
@@ -48,8 +48,8 @@ _**_**Please follow the steps below to perform the Division**_**_
 * Press the other number (0, 1, 2, 3, -----9)
 * Press the **Equals Button** (**=**).
 
-### **The result will be displayed on the Screen**
+#### **The result will be displayed on the Screen**
 
-### For Example: 6 / 2 = 3
+### **For Example**: 6 / 2 = 3
 
 ![](https://github.com/tartas113/Github-Wiki-Pages-Updation/blob/main/Division%20Function.PNG)
