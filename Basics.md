@@ -28,4 +28,4 @@ git commit
 👎 
 
 ### 7. To send an mail 
-[tahir.rhm@gmail.com](#mailtotahir.rhm@gmail.com)
+[tahir.rhm@gmail.com](mailto:tahir.rhm@gmail.com)
