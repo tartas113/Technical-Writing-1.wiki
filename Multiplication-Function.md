@@ -9,4 +9,4 @@ _**_**Please follow the steps below to perform the Multiplication**_**_
 ### **The result will be displayed on the Screen**
 
 ### For Example: 2 * 3 = 6
-
+![](https://github.com/tartas113/Github-Wiki-Pages-Updation/blob/main/Multiplication.PNG)
