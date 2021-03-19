@@ -1,7 +1,4 @@
-# Summary
-In this section you will find some of the basic calculation functions. 
-
-## Table of Content
+# Table of Content
 1. [Addition](#1.-Addition-Function)
 2. [Subtraction](#2.-Subtraction-Function)
 3. [Multiplication](#3.-Multiplication-Function)
@@ -9,7 +6,7 @@ In this section you will find some of the basic calculation functions.
 
 
 
-### 1. Addition Function
+## 1. Addition Function
 
 _**_**Please follow the steps below to perform the Addition**_**_
 * Open the App
